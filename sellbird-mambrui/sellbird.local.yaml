@@ -1,24 +1,26 @@
 persona:
-  name: YOUR NAME
+  name: Esther Alitwala
   company: HH Villa Malindi
-  role: Owner / Host
-  email: 'EDIT: you@hhvilla.me'
+  role: Owner, HH Villa Malindi
+  email: 'EDIT: a sending address on a separate domain (not info@dunesidehosts.com)'
   linkedin: ''
   tone: warm, local, straightforward, respectful
 product:
   name: HH Villa Malindi
-  description: 'HH Villa is a holiday villa on the Malindi coast near Mambrui (EDIT: number of bedrooms,
-    how many guests it sleeps, pool, distance to the beach). We work with travel agents, tour operators,
-    event and wedding planners, dive centres, kitesurf schools and retreat organisers who need a comfortable,
-    private place for their clients or groups to stay. Book through us directly, or via Airbnb, Booking.com
-    and Google. Website: https://hhvilla.me'
+  description: 'HH Villa Malindi is a Swahili-style villa in Malindi, Kenya, with makuti roofs and coral
+    stone walls, set in tropical gardens with a private pool and a garden spa. Six bedrooms with six bathrooms,
+    sleeping up to 12: a three-bedroom main house (up to 6 guests) and three one-bedroom garden bungalows
+    with kitchenettes (2 guests each), plus beach-access apartments with one or two bedrooms. Guests can
+    book the whole villa or single units. A personal chef is available on request, and water sports and
+    ocean trips are minutes away. Hosting guests for over 6 years, with guests from the UK, Germany, Canada
+    and Kenya. Website: https://hhvilla.me'
   pricing: 'EDIT: nightly rate, plus partner/trade rate or commission for businesses that send guests'
   key_benefits:
-  - Private villa for families, couples and small groups, a calm alternative to big resorts
+  - Whole-villa privacy for groups of up to 12, or single bungalows for couples
+  - Private pool, garden spa with massages and treatments, and a personal chef on request
+  - 'Authentic Swahili architecture: makuti roofs, coral stone, tropical gardens'
   - 'Partner rate or commission for every booking you send (EDIT: your rate)'
-  - Fast replies and confirmations on WhatsApp or email
-  - Our team on the ground handles check-in, cleaning and guest care, so your clients are looked after
-  - 'Already trusted by guests on Airbnb, Booking.com and Google (EDIT: your review score)'
+  - Esther and her team reply fast on WhatsApp and look after every guest
   objection_responses:
     already have suppliers: Makes sense. We're a good backup for peak dates when the big Malindi hotels
       are full, and for clients who want a private villa.
@@ -101,6 +103,9 @@ channels:
       recipient_timezone: true
     link_domains:
     - hhvilla.me
+    - dunesidehosts.com
+    phone_numbers:
+    - +254 715 384 796
   linkedin:
     enabled: false
     max_daily_connections: 20
