@@ -1,0 +1,111 @@
+persona:
+  name: YOUR NAME
+  company: YOUR BUSINESS NAME
+  role: Founder, Hosting Management
+  email: you@your-sending-domain.com
+  linkedin: ''
+  tone: warm, local, straightforward, respectful
+product:
+  name: Partner accommodation in Mambrui for travel agents
+  description: We manage holiday villas, cottages and guest houses in Mambrui on the Malindi coast. Travel
+    agents and tour operators can book them for their clients with a trade commission, fast confirmations,
+    and our local team handling check-in, cleaning and guest care.
+  pricing: 'Trade rates with commission for agents (EDIT: e.g. 10-15%)'
+  key_benefits:
+  - Quiet beach stays in Mambrui to add to Malindi and Watamu packages
+  - 'Trade commission on every booking (EDIT: your rate)'
+  - Fast availability replies and confirmations, by WhatsApp or email
+  - 'Local team on the ground: airport/transfer coordination, check-in, cleaning and 24/7 guest support'
+  objection_responses:
+    already have suppliers: Makes sense. We're a good backup for peak dates when the big Malindi hotels
+      are full, and for clients who want a private villa.
+    commission too low: Happy to talk about it. Tell me your usual volume and we can agree a rate that
+      works.
+    not interested: No problem. If you'd like our rate sheet for your files, just reply and I'll send
+      it.
+    never heard of you: Fair. We can host one of your team for a familiarisation stay, so you can see
+      the properties yourself.
+  offer:
+    primary: 'Trade partnership: book our Mambrui properties with commission'
+    entry: Our trade rate sheet and photo pack for the Mambrui properties, sent the same day
+    goal: get_reply
+    booking_method: ask_preference
+    booking_url: ''
+    meeting_duration: 15 minutes
+    meeting_owner: YOUR NAME
+icp:
+  industries:
+  - travel agency
+  - tour operator
+  - safari company
+  company_size: 1-50 employees
+  titles:
+  - Owner
+  - Managing Director
+  - Director
+  - Operations Manager
+  - Reservations Manager
+  - Sales Manager
+  - Travel Consultant
+  geography:
+  - Malindi, Kenya
+  - Watamu, Kenya
+  - Kilifi, Kenya
+  - Mombasa, Kenya
+  - Nairobi, Kenya
+  geo_coordinates:
+    Malindi, Kenya: -3.218,40.117,15
+    Watamu, Kenya: -3.355,40.020,10
+    Kilifi, Kenya: -3.630,39.850,15
+    Mombasa, Kenya: -4.043,39.668,20
+    Nairobi, Kenya: -1.286,36.817,20
+  keyword_variants: {}
+  hiring_signals:
+  - reservations
+  - travel consultant
+  - tour consultant
+channels:
+  email:
+    enabled: true
+    provider: gmail
+    max_daily_sends: 50
+    require_approval: true
+    send_to_risky: false
+    max_bounce_rate: 0.05
+    warmup:
+      start_date: ''
+      min_days: 14
+      start_sends: 5
+      daily_increase: 3
+      dkim_selector: ''
+    signature:
+      logo: ''
+      width: 120
+      alt: ''
+      link: ''
+      direction: auto
+    send_window:
+      start: 08:00
+      end: '17:00'
+      weekdays_only: true
+      recipient_timezone: true
+  linkedin:
+    enabled: false
+    max_daily_connections: 20
+    max_daily_messages: 10
+usage:
+  max_daily_claude_percent: 80
+  heartbeat_interval_minutes: 15
+  quiet_hours:
+    start: '22:00'
+    end: 07:00
+    timezone: Africa/Nairobi
+compliance:
+  postal_address: 'EDIT: your business postal address (e.g. P.O. Box ..., Malindi)'
+  opt_out_line: Not interested? Just reply and I won't email you again.
+  do_not_contact: []
+  precleared:
+    enabled: false
+    sender_country: ''
+    address_source: unknown
+    prospect_country: ''
