@@ -1,0 +1,48 @@
+diff --git a/sellbird/collectors/discover.py b/sellbird/collectors/discover.py
+index 6064f8b..d0ee798 100644
+--- a/sellbird/collectors/discover.py
++++ b/sellbird/collectors/discover.py
+@@ -1099,6 +1099,32 @@ class OpenStreetMap(DiscoveryProvider):
+         "attorney": ['office=lawyer'],
+         "contractor": ['craft=builder', 'office=construction_company'],
+         "landscap": ['craft=gardener', 'shop=garden_centre'],
++        # Travel trade: agents and tour / safari operators
++        "travel": ['shop=travel_agency', 'office=travel_agent',
++                   'office=tour_operator'],
++        "tour": ['office=tour_operator', 'shop=travel_agency',
++                 'office=travel_agent'],
++        "safari": ['office=tour_operator', 'shop=travel_agency'],
++        # Others who bring guests: event and wedding planners, dive centres,
++        # kitesurf and water-sports schools, yoga retreats
++        "event": ['office=event_management', 'craft=event_planner'],
++        "wedding": ['office=event_management', 'shop=wedding',
++                    'craft=event_planner'],
++        "dive": ['amenity=dive_centre', 'shop=scuba_diving'],
++        "scuba": ['amenity=dive_centre', 'shop=scuba_diving'],
++        "kite": ['sport=kitesurfing', 'shop=water_sports'],
++        "water sport": ['shop=water_sports', 'sport=kitesurfing'],
++        "yoga": ['sport=yoga', 'leisure=fitness_centre'],
++        "guest": ['tourism=guest_house', 'tourism=apartment', 'tourism=chalet'],
++        "villa": ['tourism=guest_house', 'tourism=apartment', 'tourism=chalet',
++                  'tourism=hotel'],
++        "holiday": ['tourism=apartment', 'tourism=chalet', 'tourism=guest_house'],
++        "cottage": ['tourism=chalet', 'tourism=guest_house'],
++        "vacation rental": ['tourism=apartment', 'tourism=chalet',
++                            'tourism=guest_house'],
++        "lodge": ['tourism=hotel', 'tourism=guest_house'],
++        "hotel": ['tourism=hotel', 'tourism=motel'],
++        "hostel": ['tourism=hostel'],
+         # Spanish terms
+         "ferreter": ['shop=hardware', 'shop=doityourself'],
+         "supermercado": ['shop=supermarket'],
+@@ -1202,7 +1228,9 @@ class OpenStreetMap(DiscoveryProvider):
+                 address=" ".join(x for x in (tags.get("addr:housenumber"),
+                                              tags.get("addr:street")) if x),
+                 location=city or query.location,
+-                category=tags.get("craft") or tags.get("shop") or tags.get("office") or "",
++                category=(tags.get("craft") or tags.get("shop") or tags.get("office")
++                          or tags.get("tourism") or tags.get("amenity")
++                          or tags.get("sport") or ""),
+                 has_website=bool(site),
+                 external_id=f"osm:{el.get('type')}/{el.get('id')}",
+                 source_url=f"https://www.openstreetmap.org/{el.get('type')}/{el.get('id')}",

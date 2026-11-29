@@ -1,0 +1,128 @@
+persona:
+  name: Esther Alitwala
+  company: HH Villa Malindi
+  role: Owner, HH Villa Malindi
+  email: 'EDIT: a sending address on a separate domain (not info@dunesidehosts.com)'
+  linkedin: ''
+  tone: warm, local, straightforward, respectful
+product:
+  name: HH Villa Malindi
+  description: 'HH Villa Malindi is a Swahili-style villa in Malindi, Kenya, with makuti roofs and coral
+    stone walls, set in tropical gardens with a private pool and a garden spa. Six bedrooms with six bathrooms,
+    sleeping up to 12: a three-bedroom main house (up to 6 guests) and three one-bedroom garden bungalows
+    with kitchenettes (2 guests each), plus beach-access apartments with one or two bedrooms. Guests can
+    book the whole villa or single units. A personal chef is available on request, and water sports and
+    ocean trips are minutes away. Hosting guests for over 6 years, with guests from the UK, Germany, Canada
+    and Kenya. Website: https://hhvilla.me'
+  pricing: 'EDIT: nightly rate, plus partner/trade rate or commission for businesses that send guests'
+  key_benefits:
+  - Whole-villa privacy for groups of up to 12, or single bungalows for couples
+  - Private pool, garden spa with massages and treatments, and a personal chef on request
+  - 'Authentic Swahili architecture: makuti roofs, coral stone, tropical gardens'
+  - 'Partner rate or commission for every booking you send (EDIT: your rate)'
+  - Esther and her team reply fast on WhatsApp and look after every guest
+  objection_responses:
+    already have suppliers: Makes sense. We're a good backup for peak dates when the big Malindi hotels
+      are full, and for clients who want a private villa.
+    commission too low: Happy to talk about it. Tell me your usual volume and we can agree a rate that
+      works.
+    not interested: No problem. If you'd like our rate sheet for your files, just reply and I'll send
+      it.
+    never heard of you: Fair. We can host one of your team for a familiarisation stay, so you can see
+      the properties yourself.
+  offer:
+    primary: Partner bookings at HH Villa with a trade rate or commission
+    entry: Our partner rate sheet and photo pack for HH Villa, sent the same day
+    goal: get_reply
+    booking_method: ask_preference
+    booking_url: ''
+    meeting_duration: 15 minutes
+    meeting_owner: YOUR NAME
+icp:
+  industries:
+  - travel agency
+  - tour operator
+  - safari company
+  - event planner
+  - wedding planner
+  - dive centre
+  - kitesurf school
+  - yoga retreat
+  company_size: 1-50 employees
+  titles:
+  - Owner
+  - Managing Director
+  - Director
+  - Founder
+  - Operations Manager
+  - Reservations Manager
+  - Sales Manager
+  - Event Coordinator
+  - Travel Consultant
+  geography:
+  - Malindi, Kenya
+  - Watamu, Kenya
+  - Kilifi, Kenya
+  - Mombasa, Kenya
+  - Nairobi, Kenya
+  geo_coordinates:
+    Malindi, Kenya: -3.218,40.117,15
+    Watamu, Kenya: -3.355,40.020,10
+    Kilifi, Kenya: -3.630,39.850,15
+    Mombasa, Kenya: -4.043,39.668,20
+    Nairobi, Kenya: -1.286,36.817,20
+  keyword_variants: {}
+  hiring_signals:
+  - reservations
+  - travel consultant
+  - tour consultant
+channels:
+  email:
+    enabled: true
+    provider: gmail
+    max_daily_sends: 50
+    require_approval: true
+    send_to_risky: false
+    max_bounce_rate: 0.05
+    warmup:
+      start_date: ''
+      min_days: 14
+      start_sends: 5
+      daily_increase: 3
+      dkim_selector: ''
+    signature:
+      logo: ''
+      width: 120
+      alt: ''
+      link: ''
+      direction: auto
+    send_window:
+      start: 08:00
+      end: '17:00'
+      weekdays_only: true
+      recipient_timezone: true
+    link_domains:
+    - hhvilla.me
+    - dunesidehosts.com
+    phone_numbers:
+    - +254 715 384 796
+  linkedin:
+    enabled: false
+    max_daily_connections: 20
+    max_daily_messages: 10
+usage:
+  max_daily_claude_percent: 80
+  heartbeat_interval_minutes: 15
+  quiet_hours:
+    start: '22:00'
+    end: 07:00
+    timezone: Africa/Nairobi
+compliance:
+  postal_address: 'EDIT: your business postal address (e.g. P.O. Box ..., Malindi)'
+  opt_out_line: Not interested? Just reply and I won't email you again.
+  do_not_contact: []
+  precleared:
+    enabled: false
+    sender_country: ''
+    address_source: unknown
+    prospect_country: ''
